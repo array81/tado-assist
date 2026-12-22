@@ -1,0 +1,106 @@
+{
+    "config": {
+        "step": {
+            "activation": {
+                "title": "Anmeldung erforderlich",
+                "description": "Folge zum Anmelden den Anweisungen unter dieser Adresse: {auth_url}\nKlicke anschließend auf „Absenden“, um fortzufahren.",
+                "description_placeholders": {
+                    "auth_url": "Adresse zum Abschließen der Anmeldung"
+                }
+            },
+            "reauth_activation": {
+                "title": "Anmeldung erforderlich",
+                "description": "Eine erneute Anmeldung ist erforderlich. Folge den Anweisungen unter dieser Adresse: {auth_url}\nKlicke anschließend auf „Absenden“, um fortzufahren.",
+                "description_placeholders": {
+                    "auth_url": "Adresse zum Abschließen der Anmeldung"
+                }
+            },
+            "config": {
+                "title": "Optionen für Tado Assist",
+                "description": "Wähle das Aktualisierungsintervall und die URL der Tado-API.",
+                "data": {
+                    "scan_interval": "Aktualisierungsintervall (Sekunden)",
+                    "api_url": "URL der Tado-API"
+                }
+            }
+        },
+        "data": {
+            "auth_submitted": "Anmeldung auf der Tado-Website abgeschlossen"
+        },
+        "error": {
+            "auth_not_started": "Die Anmeldung wurde noch nicht gestartet.",
+            "unknown": "Unbekannter Fehler.",
+            "expired": "Der Code ist abgelaufen. Ein neuer Link wurde erstellt. Versuche es jetzt erneut.",
+            "activation_failed": "Anmeldung fehlgeschlagen. Versuche es erneut."
+        },
+        "abort": {
+            "reauth_successful": "Du hast dich erfolgreich erneut angemeldet. Du kannst dieses Fenster jetzt schließen."
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "title": "Optionen für Tado Assist",
+                "description": "Wähle das Aktualisierungsintervall und die URL der Tado-API.",
+                "data": {
+                    "scan_interval": "Aktualisierungsintervall (Sekunden)",
+                    "api_url": "URL der Tado-API"
+                }
+            }
+        }
+    },
+    "entity": {
+        "binary_sensor": {
+            "tado_binary_home_state": {
+                "name": "Modus",
+                "description": "Zeigt an, ob jemand zu Hause ist",
+                "state_attributes": {
+                    "devices_at_home": {
+                        "name": "Mobilgeräte zu Hause"
+                    }
+                },
+                "state": {
+                    "on": "Zu Hause",
+                    "off": "Abwesend"
+                }
+            },
+            "tado_binary_open_windows": {
+                "name": "Fenster",
+                "description": "Zeigt an, ob Fenster geöffnet sind",
+                "state_attributes": {
+                    "windows_open_zones": {
+                        "name": "Zonen mit offenen Fenstern"
+                    }
+                },
+                "state": {
+                    "on": "Offen",
+                    "off": "Geschlossen"
+                }
+            }
+        },
+        "switch": {
+            "tado_switch_assist": {
+                "name": "Assistent aktivieren"
+            },
+            "tado_switch_georeferencing": {
+                "name": "Standortbestimmung"
+            },
+            "tado_switch_auto_window_control": {
+                "name": "Fenstersteuerung"
+            },
+            "tado_switch_away_control": {
+                "name": "Abwesend"
+            }
+        }
+    },
+    "issue": {
+        "auth_not_started": {
+            "title": "Anmeldung noch nicht gestartet",
+            "description": "Schließe die Anmeldung für {{ title }} ab. Öffne dazu die Konfiguration der Integration."
+        },
+        "auth_pending": {
+            "title": "Anmeldung ausstehend",
+            "description": "Schließe die ausstehende Anmeldung für {{ title }} in der Tado-Oberfläche ab."
+        }
+    }
+}
